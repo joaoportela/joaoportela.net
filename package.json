@@ -1,8 +1,0 @@
-{
-  "name": "joao-portela",
-  "version": "0.1.0",
-  "private": true,
-  "devDependencies": {
-    "prettier": "3.10.3"
-  }
-}
