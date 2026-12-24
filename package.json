@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "devDependencies": {
-    "@netlify/plugin-lighthouse": "^6.0.3",
+    "@netlify/plugin-lighthouse": "^6.0.6",
     "prettier": "3.10.3"
   }
 }
