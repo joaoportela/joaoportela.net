@@ -13,7 +13,7 @@
 	"remoteEnv": {
 		"PATH": "/home/node/.local/share/mise/shims:${containerEnv:PATH}"
 	},
-	"postCreateCommand": "mise install && npm install",
+	"postCreateCommand": "mise install",
 
 	"forwardPorts": [8000],
 	"portsAttributes": {
